@@ -1,0 +1,10 @@
+.default-div {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  padding-top: 4rem;
+}
+
+.default {
+  position: relative;
+}

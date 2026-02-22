@@ -1,0 +1,95 @@
+.reg-input--container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.reg-input--container input {
+  width: 100%;
+  padding: 14px 30px;
+  border: 1px solid rgba(112, 112, 112, 1);
+  border-radius: 0;
+}
+
+.reg-input--container label {
+  width: 100%;
+  font-size: 0.875rem;
+  color: rgb(0, 0, 1);
+  font-weight: bold;
+}
+.reg-div {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+@media screen and (min-width: 43.75rem) {
+  .reg-div {
+    flex-direction: row;
+    gap: 20px;
+  }
+}
+
+.reg-form {
+  width: 100%;
+  max-width: 56.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 2rem;
+}
+
+#address {
+  height: 100px;
+  resize: vertical;
+}
+
+.reg-radio-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reg-radio-container > label {
+  width: 100%;
+  font-size: 0.875rem;
+  color: rgb(0, 0, 1);
+  font-weight: bold;
+}
+
+.reg-radio {
+  display: flex;
+  gap: 83px;
+}
+.reg-check-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 18px;
+}
+
+.reg-check-container span {
+  font-size: 0.875rem;
+  color: rgb(0, 0, 1);
+  font-weight: bold;
+}
+
+.check-div {
+  display: flex;
+  gap: 24px;
+}
+.check-div > label {
+  transform: translateY(-1px);
+}
+
+.reg-form .reg-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 140px;
+  background: rgba(17, 75, 156, 1);
+  padding: 15px 34px;
+  color: white;
+  cursor: pointer;
+  border: none;
+}

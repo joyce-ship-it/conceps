@@ -1,0 +1,54 @@
+.person-div {
+  display: flex;
+}
+
+.img-2,
+.img-3,
+.img-4 {
+  margin-left: -15px;
+}
+
+.span-1,
+.span-2 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 30px;
+  letter-spacing: -1%;
+}
+.span-2 {
+  color: rgba(19, 121, 240, 1);
+}
+
+.started-info {
+  font-weight: 400;
+
+  font-size: 14px;
+
+  line-height: 22px;
+  letter-spacing: 0%;
+}
+
+.span-contain {
+  display: flex;
+  flex-direction: column;
+}
+
+.first-container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.starter-container {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 0.5rem;
+  padding: 40px;
+  border: 1px solid rgba(230, 232, 240, 1);
+  box-shadow: 0px 4px 5px 0px rgba(0, 0, 0, 0.03);
+}
+
+.started-card {
+  display: grid;
+  justify-items: center;
+}

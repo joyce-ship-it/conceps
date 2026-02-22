@@ -1,0 +1,149 @@
+.signIn-form {
+  box-sizing: border-box;
+  padding: 1rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  width: 100%;
+  min-width: 17.5rem;
+  max-width: 22rem;
+  border-radius: 0.4rem;
+  border: 1px solid #d6d3d1;
+  box-shadow: 0.3px 0.6px 0.6px #d6d3d1;
+}
+.signIn {
+  width: 100%;
+  padding: 0.4rem;
+  cursor: pointer;
+  padding: 0.8rem 0;
+  background: #155dfc;
+  color: white;
+  border: none;
+  border-radius: 0.4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.1;
+}
+.signIn:hover {
+  opacity: 0.9;
+}
+
+.icon--container {
+  display: block;
+  height: 15px;
+  width: 15px;
+}
+.icon--container > img {
+  height: 100%;
+  width: 100%;
+}
+
+h2 {
+  font-weight: normal;
+  font-size: 1.3rem;
+  text-align: center;
+  padding-bottom: 0.5rem;
+}
+
+.firstDiv {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 1rem;
+}
+.lightSpan {
+  color: #838383;
+  font-size: 0.8rem;
+}
+.signUp {
+  font-size: 0.8rem;
+  text-decoration: none;
+  color: #155dfc;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.buttonContainer button {
+  background: none;
+  padding: 0.4rem 1rem;
+  border: 1px solid #d6d3d1;
+  box-shadow: 0.3px 0.6px 0.6px #d6d3d1;
+  border-radius: 0.4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.separate {
+  position: relative;
+  padding: 1rem 0rem;
+}
+
+.separate span {
+  color: #9c9c9c;
+  border-radius: 50%;
+  background-color: white;
+  padding-left: 4px;
+  padding-right: 4px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.8rem;
+}
+
+hr {
+  color: #a6a09b;
+}
+.input--parent {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.input--container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+}
+.forgot--password {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  font-size: 0.8rem;
+  color: #155dfc;
+}
+
+label {
+  color: #44403b;
+  font-size: 0.9rem;
+}
+
+input {
+  padding: 0.5rem;
+  border-radius: 0.4rem;
+  border: 1px solid #a6a09b;
+}
+
+.remember--div {
+  padding: 0.8rem 0;
+  display: flex;
+  gap: 10px;
+
+  align-items: center;
+}
+.remember--div label {
+  transform: translateY(-5%);
+}
+
+.remember--div a {
+  color: #155dfc;
+  text-decoration: none;
+}

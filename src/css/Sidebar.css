@@ -1,0 +1,62 @@
+.sidebar {
+  position: absolute;
+  z-index: 10;
+  left: 0;
+  min-width: 240px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  border: 1px solid black;
+  background: white;
+}
+
+.conceps {
+  font-weight: 700;
+  font-style: bold;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 3%;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.side-dash {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  cursor: pointer;
+  background-color: rgba(249, 249, 249, 1);
+  border-right: 1px solid rgba(230, 232, 240, 1);
+  border-radius: 8px;
+}
+.user,
+.apps {
+  color: rgba(164, 171, 191, 1);
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 20px;
+  letter-spacing: 0%;
+}
+.list-div {
+  display: flex;
+  gap: 10px;
+}
+.list-contain {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.sidebar button {
+  padding: 0.4rem;
+  background: none;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+
+.close {
+  display: none;
+}
