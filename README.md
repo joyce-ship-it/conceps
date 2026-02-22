@@ -19,3 +19,4 @@ React
 Plain CSS - flexbox and grid
 
 the files are grouped under their respective folders.
+no component libraries were used as per requirements.
